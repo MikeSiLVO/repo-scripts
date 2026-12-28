@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.steps.test" name="Steps Test" version="1.0.0" provider-name="tester">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.does.not.exist" version="1.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_gb">Test</summary>
+    <description lang="en_gb">Test</description>
+    <license>GPLv9</license>
+    <platform>all</platform>
+  </extension>
+</addon>
